@@ -3,7 +3,7 @@
 // @namespace    http://tampermonkey.net/
 // @version      1.0
 // @description  Block pop-up tabs and modal overlays (does not block ads)
-// @author       You
+// @author       Priorse
 // @match        *://*/*
 // @grant        window.close
 // @run-at       document-start
